@@ -1,0 +1,24 @@
+/* Large screens */
+@media screen and (min-width: 700px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .discover-card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .discover-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 5px 14px rgba(0, 0, 0, 0.12);
+    }
+}
+
+@media screen and (min-width: 1000px) {
+
+    .discover-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
