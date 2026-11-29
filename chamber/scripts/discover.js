@@ -31,7 +31,28 @@ function displayPlaces(place) {
 
 displayPlaces(places);
 
-const visitMessage = document.querySelector("#visit-message"); 
+const visitMessage = document.querySelector("#visit-message");
 
 const currentVisit = Date.now();
 const lastVisit = Number(localStorage.getItem("lastVisit"));
+
+if (lastVisit === 0) {
+    visitMessage.textContent =
+        "Welcome! Let us know if you have any questions."
+} else {
+    const difference = currentVisit - lastVisit;
+    const daysBetweenVisits = Math.floor(
+        difference / (1000 * 60 * 60 * 24)
+    );
+
+    if (daysBetweenVisits < 1) {
+        visitMessage.textContent = "Back so soon! Awesome!";
+    } else {
+        const dayText = daysBetweenVisits === 1 ? "day" : "days";
+
+        visitMessage.textContent = 
+            `You last visited ${daysBetweenVisits} ${dayText} ago.`;
+    }
+}
+
+localStorage.setItem("lastVisit", currentVisit);
