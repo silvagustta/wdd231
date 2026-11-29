@@ -30,3 +30,8 @@ function displayPlaces(place) {
 }
 
 displayPlaces(places);
+
+const visitMessage = document.querySelector("#visit-message"); 
+
+const currentVisit = Date.now();
+const lastVisit = Number(localStorage.getItem("lastVisit"));

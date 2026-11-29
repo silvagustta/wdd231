@@ -17,7 +17,7 @@ const places = [
         name: "Mercado Municipal Adolpho Lisboa",
         address: "Rua dos Barés, 46, Centro, Manaus - AM",
         description: "A historic market where visitors can discover regional products, local food, and Amazonian culture.",
-        image: "images/discover/mercado-adolpho-lisboa.webp",
+        image: "images/discover/adolfo-lisboa.webp",
         alt: "Historic facade of Mercado Municipal Adolpho Lisboa"
     },
     {
@@ -38,14 +38,14 @@ const places = [
         name: "Bosque da Ciência",
         address: "Av. Bem-Te-Vi, Petrópolis, Manaus - AM",
         description: "A green space dedicated to environmental education and the study of Amazonian biodiversity.",
-        image: "images/discover/bosque-ciencia.webp",
+        image: "images/discover/bosque-da-ciencia.webp",
         alt: "Green forest area at Bosque da Ciência"
     },
     {
         name: "Palacete Provincial",
         address: "Praça Heliodoro Balbi, Centro, Manaus - AM",
         description: "A historic building that houses museums and cultural exhibitions in the city center.",
-        image: "images/discover/palacete-provincial.webp",
+        image: "images/discover/palacete.webp",
         alt: "Historic facade of Palacete Provincial"
     },
     {
