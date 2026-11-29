@@ -2,7 +2,7 @@ import places from "../data/discover.mjs";
 
 const discoverGrid = document.querySelector("#discover-grid");
 
-function displayPlaces(place) {
+function displayPlaces(places) {
     places.forEach((place) => {
         const card = document.createElement("article");
         const image = document.createElement("img");
@@ -13,8 +13,8 @@ function displayPlaces(place) {
         card.classList.add("discover-card");
 
         image.src = place.image;
-        image.alt = place.alt
-        image.loading = "lazy"
+        image.alt = place.alt;
+        image.loading = "lazy";
 
         title.textContent = place.name;
         address.textContent = place.address;
@@ -38,7 +38,7 @@ const lastVisit = Number(localStorage.getItem("lastVisit"));
 
 if (lastVisit === 0) {
     visitMessage.textContent =
-        "Welcome! Let us know if you have any questions."
+        "Welcome! Let us know if you have any questions.";
 } else {
     const difference = currentVisit - lastVisit;
     const daysBetweenVisits = Math.floor(
