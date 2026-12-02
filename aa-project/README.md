@@ -1,5 +1,7 @@
 - Program structure
-    
+
+    More Than Cars. It's a Culture.
+
     Project WDD 231 - DriveHub
     |
     |-📂 Data/
