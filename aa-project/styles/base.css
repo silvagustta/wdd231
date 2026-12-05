@@ -1,9 +1,42 @@
 :root {
+    /* color */
     --background-color: #101114;
     --text-color: #E7E7E7;
     --accent-color: #F05A28;
     --card-color: #1c1c21;
-
+    /* Typography */
     --font-primary: 'Rajdhani', sans-serif;
     --font-logo: 'Orbitron', sans-serif;
+    /* layout */
+    --max-width: 1200px;
+    /* transitions */
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
 }
