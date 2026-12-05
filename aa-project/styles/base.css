@@ -41,29 +41,75 @@ button {
     cursor: pointer;
 }
 
-@media screen and (min-width: 768px) {
-    #menu-button {
-        display: none;
-    }
+/* header */
+header {
+    background-color: var(--background-color);
+    padding: 1rem;
+}
 
-    nav {
-        display: block;
-    }
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
 
-    nav ul {
-        display: flex;
-        align-items: center;
-        gap: 2rem;
-        list-style: none;
-    }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
 
-    nav a {
-        font-size: 1.1rem;
-        font-weight: 600;
-        transition: color var(--transition);
-    }
+.logo img {
+    width: 50px;
+}
 
-    nav a:hover {
-        color: var(--accent-color);
-    }
+.logo-title {
+    font-family: var(--font-logo);
+    font-size: 1.2rem;
+    color: var(--accent-color);
+}
+
+.logo div p:last-child {
+    font-size: 0.75rem;
+}
+
+#menu-button {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.8rem;
+}
+
+nav {
+    display: none;
+}
+
+
+footer {
+    background-color: var(--card-color);
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+footer a {
+    transition: color var(--transition);
+}
+
+footer a:hover {
+    color: var(--accent-color)
 }

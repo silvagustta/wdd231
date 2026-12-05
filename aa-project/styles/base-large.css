@@ -1,0 +1,44 @@
+@media screen and (min-width: 768px) {
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: block;
+    }
+
+    nav ul {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        list-style: none;
+    }
+
+    nav a {
+        font-size: 1.1rem;
+        font-weight: 600;
+        transition: color var(--transition);
+    }
+
+    nav a:hover {
+        color: var(--accent-color);
+    }
+
+    /* footer */
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+        text-align: left;
+        padding: 2rem max(2rem, cal((100% - var(--max-width)) / 2));
+    }
+
+    footer p {
+        margin-bottom: 0;
+    }
+
+    footer ul {
+        margin-top: 0;
+    }
+}
