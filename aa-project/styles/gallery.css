@@ -1,0 +1,178 @@
+/* hero */
+.gallery-hero {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.gallery-hero-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery-hero-content {
+    padding: 2rem 1.5rem;
+}
+
+.gallery-hero-content p:first-child {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.gallery-hero-content h1 {
+    font-family: var(--font-logo);
+    font-size: 2rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.gallery-hero-content p:last-child {
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* filter */
+.gallery-filters {
+    padding: 3rem 1.5rem 2rem;
+}
+
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.filter-header {
+    text-align: center;
+}
+
+.filter-header p {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.filter-header h2 {
+    font-family: var(--font-logo);
+    font-size: 1.7rem;
+    margin-top: 0.5rem;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.filter-buttons button {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid #333;
+    padding: 0.7rem 1.2rem;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button:focus-visible {
+    background: var(--accent);
+    color: #fff;
+    outline: none;
+}
+
+/* container */
+.gallery-container {
+    padding: 2rem 1.5rem 4rem;
+}
+
+.gallery-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.gallery-header {
+    text-align: center;
+}
+
+.gallery-header p {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.gallery-header h2 {
+    font-family: var(--font-logo);
+    font-size: 1.8rem;
+    margin-top: 0.5rem;
+}
+
+.cars-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+/* community */
+.gallery-cta {
+    background: var(--card);
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.gallery-cta-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.gallery-cta-content p:first-child {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.gallery-cta-content h2 {
+    font-family: var(--font-logo);
+    font-size: 1.8rem;
+}
+
+.gallery-cta-content p:nth-of-type(2) {
+    color: var(--text);
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+.gallery-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background: var(--accent);
+    color: #fff;
+    padding: 0.85rem 1.5rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.gallery-cta-button:hover,
+.gallery-cta-button:focus-visible {
+    background: #d94b1f;
+}

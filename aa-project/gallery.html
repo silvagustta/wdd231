@@ -1,86 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project | DriveHub</title>
-    <meta name="author" content="Gustavo da Silva Pereira">
-    <meta name="description"
-        content="DriveHub is a project that will be designed to be a way to show how simple things can be a big project.">
+    <meta name="author" content="Gustavo da Silva Pereira" />
+    <meta
+      name="description"
+      content="DriveHub is a project that will be designed to be a way to show how simple things can be a big project."
+    />
     <!-- css -->
-    <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/base-large.css">
-    <link rel="stylesheet" href="styles/gallery.css">
-    <link rel="stylesheet" href="styles/gallery-large.css">
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/base-large.css" />
+    <link rel="stylesheet" href="styles/gallery.css" />
+    <link rel="stylesheet" href="styles/gallery-large.css" />
     <!-- javascript -->
     <script src="scripts/main.js" defer></script>
     <!-- google font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <!-- favicon -->
-
+    <link rel="icon" type="image/webp" href="images/logo/drivehub-ico.webp" />
     <!-- icon -->
-    <script src="https://kit.fontawesome.com/e28fcbbd7a.js" crossorigin="anonymous"></script>
-</head>
+    <script>
+      src = "https://kit.fontawesome.com/e28fcbbd7a.js";
+      crossorigin = "anonymous";
+    </script>
+  </head>
 
-<body>
+  <body>
     <header>
-        <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="images/logo/logo-horizontal.webp" alt="DriveHub logo">
-                <div>
-                    <p class="logo-title">DriveHub</p>
-                    <p>More Than Cars. It's a Culture.</p>
-                </div>
-            </a>
+      <div class="header-content">
+        <a href="index.html" class="logo">
+          <img src="images/logo/logo-horizontal.webp" alt="DriveHub logo" />
+          <div>
+            <p class="logo-title">DriveHub</p>
+            <p>More Than Cars. It's a Culture.</p>
+          </div>
+        </a>
 
-            <button id="menu-button" aria-label="open navigation menu" aria-expanded="false"
-                aria-controls="primary-navigation">
-                &#9776;
-            </button>
-            <nav id="primary-navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about-us.html">About Us</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="community.html">Community</a></li>
-                </ul>
-            </nav>
-        </div>
+        <button
+          id="menu-button"
+          aria-label="open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          &#9776;
+        </button>
+        <nav id="primary-navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main></main>
+    <main>
+      <section class="gallery-hero" aria-labelledby="gallery-hero-title">
+        <img
+          src="images/content/gallery.webp"
+          alt="garage car event"
+          class="gallery-hero-image"
+        />
+
+        <div class="gallery-hero-content">
+          <p>Explore the Automotive World</p>
+          <h1 id="gallery-hero-title">Legends on Four Wheels.</h1>
+          <p>
+            Discover the machines that shaped automotive history and continue to
+            inspire generations.
+          </p>
+        </div>
+      </section>
+
+      <section class="gallery-filters" aria-labelledby="gallery-filters-title">
+        <div class="filter-container">
+          <div class="filter-header">
+            <p>Find Your Favorite</p>
+            <h2 id="gallery-filters-title">Explore Categories</h2>
+          </div>
+
+          <div class="filter-buttons">
+            <button type="button" data-category="all">All Cars</button>
+            <button type="button" data-category="jdm">JDM</button>
+            <button type="button" data-category="hypercar">Hyper car</button>
+            <button type="button" data-category="selection">Selection</button>
+            <button type="button" data-category="classics">Classics</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-container" aria-labelledby="gallery-container-title">
+        <div class="gallery-content">
+          <div class="gallery-header">
+            <p>Discover the Legends</p>
+            <h2 id="gallery-container-title">Our Collection</h2>
+          </div>
+
+          <div id="cars-gallery" class="cars-gallery">
+            <!-- Cars will be generated here using JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-cta" aria-labelledby="gallery-cta-title">
+        <div class="gallery-cta-content">
+          <p>Join the MOB</p>
+          <h2 id="gallery-cta-title">The Passion Goes Beyond the Road.</h2>
+          <p>
+            Connect with automotive enthusiasts and share your passion for
+            legendary machines.
+          </p>
+
+          <a href="community.html" class="gallery-cta-button">
+            Join Our Community
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+    </main>
 
     <footer>
-        <p class="footer-author">
-            &copy; Gustavo da Silva Pereira
-        </p>
+      <p class="footer-author">&copy; Gustavo da Silva Pereira</p>
 
-        <p class="footer-copyright">
-            Copyright | 2026 | DriveHub. All rights reserved.
-        </p>
+      <p class="footer-copyright">
+        Copyright | 2026 | DriveHub. All rights reserved.
+      </p>
 
-        <ul class="footer-social">
-            <li>
-                <a href="https://github.com/silvagustta">Github</a>
-                <i class="fa-brands fa-github" aria-hidden="true"></i>
-            </li>
+      <ul class="footer-social">
+        <li>
+          <a href="https://github.com/silvagustta">Github</a>
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </li>
 
-            <li>
-                <a href="https://www.linkedin.com/in/gustavogsp/">LinkedIn</a>
-                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-            </li>
+        <li>
+          <a href="https://www.linkedin.com/in/gustavogsp/">LinkedIn</a>
+          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+        </li>
 
-            <li>
-                <a href="https://www.instagram.com/_silva.gustta_/">Instagram</a>
-                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-            </li>
-
-        </ul>
+        <li>
+          <a href="https://www.instagram.com/_silva.gustta_/">Instagram</a>
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </li>
+      </ul>
     </footer>
-</body>
-
+  </body>
 </html>
