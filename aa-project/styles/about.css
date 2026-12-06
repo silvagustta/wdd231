@@ -1,0 +1,53 @@
+/* About Hero */
+.about-hero {
+    position: relative;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 2rem 1.5rem;
+    overflow: hidden;
+}
+
+.about-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+} 
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+/* typo */
+.about-hero-content p:first-child {
+    color: var(--accent);
+    font: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.about-hero-content h1 {
+    font-family: var(--font-logo);
+    font-size: 2.2rem;
+    margin: 1rem 0;
+}
+
+.about-hero-content p:last-child {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
