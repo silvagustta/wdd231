@@ -1,4 +1,5 @@
 @media screen and (min-width: 768px) {
+
     /* GALLERY HERO */
     .gallery-hero {
         position: relative;
@@ -24,11 +25,9 @@
         content: "";
         position: absolute;
         inset: 0;
-        background: linear-gradient(
-            90deg,
-            rgba(0, 0, 0, 0.85),
-            rgba(0, 0, 0, 0.2)
-        );
+        background: linear-gradient(90deg,
+                rgba(0, 0, 0, 0.85),
+                rgba(0, 0, 0, 0.2));
         z-index: 1;
     }
 
@@ -48,8 +47,65 @@
     }
 
     /* filter */
+    .gallery-filters {
+        padding: 4rem 5% 2rem;
+    }
+
+    .filter-container {
+        gap: 2rem;
+    }
+
+    .filter-header h2 {
+        font-size: 2.2rem;
+    }
+
+    .filter-buttons {
+        gap: 1rem;
+    }
+
+    .filter-buttons button {
+        padding: 0.8rem 1.5rem;
+        font-size: 1.1rem;
+    }
 
     /* container */
+    .gallery-container {
+        padding: 3rem 5% 5rem;
+    }
+
+    .gallery-content {
+        gap: 3rem;
+    }
+
+    .gallery-header h2 {
+        font-size: 2.5rem;
+    }
+
+    .cars-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
 
     /* community */
+    .gallery-cta {
+        padding: 5rem 5%;
+    }
+
+    .gallery-cta-content {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+    .gallery-cta-content h2 {
+        font-size: 2.5rem;
+    }
+
+    .gallery-cta-content p:nth-of-type(2) {
+        font-size: 1.15rem;
+    }
+
+    .gallery-cta-button {
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+    }
 }
