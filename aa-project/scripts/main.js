@@ -69,4 +69,6 @@ async function displayFeaturedCars() {
   });
 }
 
-displayFeaturedCars();
+if (document.querySelector("#featured-cars-container")) {
+    displayFeaturedCars();
+}
