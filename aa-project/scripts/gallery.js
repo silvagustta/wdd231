@@ -1,16 +1,17 @@
-async function displayGallery(cars) {
-  const galleryContainer = document.querySelector("#cars-gallery");
+// DISPLAY GALLERY
+function displayGallery(cars) {
+    const galleryContainer = document.querySelector("#cars-gallery");
 
-  if (!galleryContainer) return;
+    if (!galleryContainer) return;
 
-  galleryContainer.innerHTML = "";
+    galleryContainer.innerHTML = "";
 
-  cars.forEach((car) => {
-    const carCard = document.createElement("article");
+    cars.forEach((car) => {
+        const carCard = document.createElement("article");
 
-    carCard.classList.add("gallery-card");
+        carCard.classList.add("gallery-card");
 
-    carCard.innerHTML = `
+        carCard.innerHTML = `
             <img src="${car.image}" alt="${car.name}" loading="lazy">
 
             <div class="gallery-card-content">
@@ -20,32 +21,38 @@ async function displayGallery(cars) {
             </div>
         `;
 
-    galleryContainer.appendChild(carCard);
-  });
+        galleryContainer.appendChild(carCard);
+    });
 }
 
 // LOAD GALLERY
 async function loadGallery() {
-  const cars = await getCars();
+    const cars = await getCars();
 
-  displayGallery(cars);
+    displayGallery(cars);
 
-  console.log("Gallery loaded:", cars.length);
+    console.log("Gallery loaded:", cars.length);
+
+    // FILTER CARS
+    const filterButtons = document.querySelectorAll("[data-category]");
+
+    filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            const selectedCategory = button.dataset.category;
+
+            filterButtons.forEach(button => {
+                button.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            const filteredCars = selectedCategory === "all"
+                ? cars
+                : cars.filter(car => car.category === selectedCategory);
+
+            displayGallery(filteredCars);
+        });
+    });
 }
 
 loadGallery();
-
-// filter
-const filterButtons = document.querySelectorAll("[data-category]");
-
-filterButtons.forEach((button) => () => {
-  button.addEventListener("click", () => {
-    const selectedCategory = button.dataset.category;
-
-    const filteredCars =
-      selectedCategory === "All"
-        ? cars
-        : cars.filter((car) => car.category === selectedCategory);
-    displayGallery(filteredCars);
-  });
-});

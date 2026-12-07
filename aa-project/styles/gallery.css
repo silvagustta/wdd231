@@ -176,3 +176,9 @@
 .gallery-cta-button:focus-visible {
     background: #d94b1f;
 }
+
+.filter-buttons button.active {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+    border-color: var(--accent-color);
+}
