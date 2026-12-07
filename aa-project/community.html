@@ -1,86 +1,251 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project | DriveHub</title>
-    <meta name="author" content="Gustavo da Silva Pereira">
-    <meta name="description"
-        content="DriveHub is a project that will be designed to be a way to show how simple things can be a big project.">
+    <meta name="author" content="Gustavo da Silva Pereira" />
+    <meta
+      name="description"
+      content="DriveHub is a project that will be designed to be a way to show how simple things can be a big project."
+    />
     <!-- css -->
-    <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/base-large.css">
-    <link rel="stylesheet" href="styles/community.css">
-    <link rel="stylesheet" href="styles/community-large.css">
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/base-large.css" />
+    <link rel="stylesheet" href="styles/community.css" />
+    <link rel="stylesheet" href="styles/community-large.css" />
     <!-- javascript -->
     <script src="scripts/main.js" defer></script>
     <!-- google font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <!-- favicon -->
-
+    <link rel="icon" type="image/webp" href="images/logo/drivehub-ico.webp" />
     <!-- icon -->
-    <script src="https://kit.fontawesome.com/e28fcbbd7a.js" crossorigin="anonymous"></script>
-</head>
+    <script>
+      src = "https://kit.fontawesome.com/e28fcbbd7a.js";
+      crossorigin = "anonymous";
+    </script>
+  </head>
 
-<body>
+  <body>
     <header>
-        <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="images/logo/logo-horizontal.webp" alt="DriveHub logo">
-                <div>
-                    <p class="logo-title">DriveHub</p>
-                    <p>More Than Cars. It's a Culture.</p>
-                </div>
-            </a>
+      <div class="header-content">
+        <a href="index.html" class="logo">
+          <img src="images/logo/logo-horizontal.webp" alt="DriveHub logo" />
+          <div>
+            <p class="logo-title">DriveHub</p>
+            <p>More Than Cars. It's a Culture.</p>
+          </div>
+        </a>
 
-            <button id="menu-button" aria-label="open navigation menu" aria-expanded="false"
-                aria-controls="primary-navigation">
-                &#9776;
-            </button>
-            <nav id="primary-navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about-us.html">About Us</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="community.html">Community</a></li>
-                </ul>
-            </nav>
-        </div>
+        <button
+          id="menu-button"
+          aria-label="open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          &#9776;
+        </button>
+        <nav id="primary-navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main></main>
+    <main>
+      <section class="communoity-hero" aria-labelledby="community-hero-title">
+        <div class="community-hero-content">
+          <p>Join the MOB</p>
+          <h1 id="community-hero-title">Build for Those Who Live Cars.</h1>
+          <p>
+            Connect with automotive enthusiasts, share your passion, and become
+            part of a community that lives and breathes cars.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="communoity-benefits"
+        aria-labelledby="community-benefits-title"
+      >
+        <div class="community-benefits-title">
+          <p>Why Join DriveHub?</p>
+          <h2 id="community-benefits-title">More Than Just a Community.</h2>
+          <p>
+            DriveHub brings together people who share the same passion for cars,
+            engineering, and automotive culture.
+          </p>
+        </div>
+
+        <div class="benefits-container">
+          <article class="benefits-card">
+            <i class="fa-solid fa-users" aria-hidden="true"></i>
+            <h3>Connect with Enthusiasts</h3>
+            <p>
+              Meet people who share your passion and build connections with
+              automotive enthusiasts.
+            </p>
+          </article>
+
+          <article class="benefits-card">
+            <i class="fa-solid fa-car" aria-hidden="true"></i>
+            <h3>Share Your Passion</h3>
+            <p>
+              Show your favorite cars, share your builds, and exchange knowledge
+              with the community.
+            </p>
+          </article>
+
+          <article class="benefits-card">
+            <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+            <h3>Discover Events</h3>
+            <p>
+              Stay connected with automotive events, gatherings, and
+              experiences.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="community-highlights"
+        aria-labelledby="community-highlights-title"
+      >
+        <div class="community-highlights-content">
+          <p>inside the MOB</p>
+          <h2 id="community-highlights-title">
+            What's Happening in Our Community
+          </h2>
+          <p>
+            Get a glimpse of the passion, creativity, and experiences that bring
+            automotive enthusiasts together.
+          </p>
+        </div>
+
+        <div class="highlights-container">
+          <article class="highlight-card">
+            <img
+              src="images/content/car-meeting.webp"
+              alt="car meeting and gathering"
+            />
+            <div>
+              <h3>Car Meet</h3>
+              <p>
+                Discover gatherings where enthusiasts come together to celebrate
+                their favorite machines.
+              </p>
+            </div>
+          </article>
+
+          <article class="highlight-card">
+            <img src="images/content/culture.webp" alt="Japanese car meeting" />
+            <div>
+              <h3>Member Builds</h3>
+              <p>
+                Explore unique projects and get inspired by the creativity of
+                fellow car enthusiasts.
+              </p>
+            </div>
+          </article>
+
+          <article class="highlight-card">
+            <img
+              src="images/content/highlight-biuld.webp"
+              alt="Modified performance car showcasing custom details"
+            />
+            <div>
+              <h3>Automotive Culture</h3>
+              <p>
+                Share the stories, engineering, and experiences that make car
+                culture special.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="communoity-join" aria-labelledby="community-join-title">
+        <div class="community-join-content">
+          <p>Become Part of the MOB</p>
+          <h2 id="community-join-title">Your Passion Belongs Here.</h2>
+          <p>
+            Whether you're into JDM legends, modern supercars, or classic
+            machines, there's a place for you here.
+          </p>
+        </div>
+
+        <form class="community-form" id="community-form">
+          <div class="form-group">
+            <label for="member-name">Your Name</label>
+            <input
+              type="text"
+              id="member-name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="member-email">Email Address</label>
+            <input
+              type="email"
+              id="member-email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="member-message">Why do you love cars?</label>
+            <textarea
+              id="member-message"
+              name="message"
+              placeholder="Tell us about your passion..."
+              rows="4"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit">Join the Community</button>
+        </form>
+      </section>
+    </main>
 
     <footer>
-        <p class="footer-author">
-            &copy; Gustavo da Silva Pereira
-        </p>
+      <p class="footer-author">&copy; Gustavo da Silva Pereira</p>
 
-        <p class="footer-copyright">
-            Copyright | 2026 | DriveHub. All rights reserved.
-        </p>
+      <p class="footer-copyright">
+        Copyright | 2026 | DriveHub. All rights reserved.
+      </p>
 
-        <ul class="footer-social">
-            <li>
-                <a href="https://github.com/silvagustta">Github</a>
-                <i class="fa-brands fa-github" aria-hidden="true"></i>
-            </li>
+      <ul class="footer-social">
+        <li>
+          <a href="https://github.com/silvagustta">Github</a>
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </li>
 
-            <li>
-                <a href="https://www.linkedin.com/in/gustavogsp/">LinkedIn</a>
-                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-            </li>
+        <li>
+          <a href="https://www.linkedin.com/in/gustavogsp/">LinkedIn</a>
+          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+        </li>
 
-            <li>
-                <a href="https://www.instagram.com/_silva.gustta_/">Instagram</a>
-                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-            </li>
-
-        </ul>
+        <li>
+          <a href="https://www.instagram.com/_silva.gustta_/">Instagram</a>
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </li>
+      </ul>
     </footer>
-</body>
-
+  </body>
 </html>
