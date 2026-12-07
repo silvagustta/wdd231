@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "Dodge Charger 1970",
+    "brand": "Dodge",
+    "category": "classics",
+    "image": "images/cars/classics/dodge-charger-1970.webp",
+    "description": "An American muscle car icon known for its aggressive design and powerful presence.",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Ford Mustang 1968",
+    "brand": "Ford",
+    "category": "classics",
+    "image": "images/cars/classics/ford-mustang-1968.webp",
+    "description": "A classic American pony car that helped shape the muscle car era.",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Lamborghini Diablo",
+    "brand": "Lamborghini",
+    "category": "classics",
+    "image": "images/cars/classics/lamborghini-diablo.webp",
+    "description": "An iconic Italian supercar remembered for its dramatic styling and V12 performance.",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Porsche 911 Carrera RS 1973",
+    "brand": "Porsche",
+    "category": "classics",
+    "image": "images/cars/classics/porsche-911-carrera-rs-1973.webp",
+    "description": "A legendary lightweight sports car celebrated for its racing heritage.",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "name": "Shelby GT500 Eleanor",
+    "brand": "Shelby",
+    "category": "classics",
+    "image": "images/cars/classics/shelby-gt500-eleanor.webp",
+    "description": "A memorable American performance car made famous by its unmistakable appearance.",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "Bugatti Chiron",
+    "brand": "Bugatti",
+    "category": "hypercar",
+    "image": "images/cars/hyper-super/bugatti-chiron.webp",
+    "description": "A high-performance hypercar combining extraordinary speed and luxury.",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "name": "Ferrari F40",
+    "brand": "Ferrari",
+    "category": "hypercar",
+    "image": "images/cars/hyper-super/ferrari-f40.webp",
+    "description": "A raw and iconic Ferrari built to celebrate the brand's racing spirit.",
+    "featured": true
+  },
+  {
+    "id": 8,
+    "name": "Ferrari LaFerrari",
+    "brand": "Ferrari",
+    "category": "hypercar",
+    "image": "images/cars/hyper-super/ferrari-laferrari.webp",
+    "description": "A hybrid flagship that combines Ferrari engineering with exceptional performance.",
+    "featured": true
+  },
+  {
+    "id": 9,
+    "name": "Lamborghini Aventador",
+    "brand": "Lamborghini",
+    "category": "hypercar",
+    "image": "images/cars/hyper-super/lamborghini-aventador.webp",
+    "description": "A dramatic V12 supercar with unmistakable Italian design.",
+    "featured": true
+  },
+  {
+    "id": 10,
+    "name": "McLaren P1",
+    "brand": "McLaren",
+    "category": "hypercar",
+    "image": "images/cars/hyper-super/mclaren-p1.webp",
+    "description": "A hybrid hypercar combining advanced technology and extreme performance.",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "name": "Honda NSX",
+    "brand": "Honda",
+    "category": "jdm",
+    "image": "images/cars/jdm/honda-nsx.webp",
+    "description": "A Japanese sports car that brought precision engineering and everyday usability together.",
+    "featured": true
+  },
+  {
+    "id": 12,
+    "name": "Mazda RX-7 FD",
+    "brand": "Mazda",
+    "category": "jdm",
+    "image": "images/cars/jdm/mazda-rx7-fd.webp",
+    "description": "A lightweight rotary-powered sports car loved by enthusiasts worldwide.",
+    "featured": true
+  },
+  {
+    "id": 13,
+    "name": "Mitsubishi Lancer Evo VI",
+    "brand": "Mitsubishi",
+    "category": "jdm",
+    "image": "images/cars/jdm/mitsubishi-lancer-evo-vi.webp",
+    "description": "A rally-bred performance sedan known for its all-wheel-drive capability.",
+    "featured": true
+  },
+  {
+    "id": 14,
+    "name": "Nissan Skyline R34",
+    "brand": "Nissan",
+    "category": "jdm",
+    "image": "images/cars/jdm/nissan-skyline-r34.webp",
+    "description": "An iconic Japanese performance car with a legendary tuning culture.",
+    "featured": true
+  },
+  {
+    "id": 15,
+    "name": "Toyota Supra MK4",
+    "brand": "Toyota",
+    "category": "jdm",
+    "image": "images/cars/jdm/toyota-supra-mk4.webp",
+    "description": "A legendary Japanese sports car famous for its tuning potential and design.",
+    "featured": true
+  },
+  {
+    "id": 16,
+    "name": "Aston Martin DB5",
+    "brand": "Aston Martin",
+    "category": "selection",
+    "image": "images/cars/selection/Aston-Martin-DB5.webp",
+    "description": "A timeless British grand tourer known for its elegance and heritage.",
+    "featured": true
+  },
+  {
+    "id": 17,
+    "name": "Audi R8",
+    "brand": "Audi",
+    "category": "selection",
+    "image": "images/cars/selection/audi-r8.webp",
+    "description": "A sophisticated sports car combining everyday usability with supercar performance.",
+    "featured": true
+  },
+  {
+    "id": 18,
+    "name": "BMW M1",
+    "brand": "BMW",
+    "category": "selection",
+    "image": "images/cars/selection/bmw-m1.webp",
+    "description": "A rare mid-engine sports car with a distinctive place in BMW history.",
+    "featured": true
+  },
+  {
+    "id": 19,
+    "name": "Ford GT 2006",
+    "brand": "Ford",
+    "category": "selection",
+    "image": "images/cars/selection/ford-gt-2006.webp",
+    "description": "A modern tribute to Ford's legendary endurance racing heritage.",
+    "featured": true
+  },
+  {
+    "id": 20,
+    "name": "Ford GT",
+    "brand": "Ford",
+    "category": "selection",
+    "image": "images/cars/selection/ford-gt-new.webp",
+    "description": "A modern supercar developed with inspiration from Ford's racing legacy.",
+    "featured": true
+  },
+  {
+    "id": 21,
+    "name": "Porsche Carrera GT",
+    "brand": "Porsche",
+    "category": "selection",
+    "image": "images/cars/selection/porsche-carrera-gt.webp",
+    "description": "A naturally aspirated V10 supercar celebrated for its analog driving experience.",
+    "featured": true
+  }
+]

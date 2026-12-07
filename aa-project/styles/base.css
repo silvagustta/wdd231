@@ -86,6 +86,35 @@ nav {
     display: none;
 }
 
+/* button mobile */
+.header-content {
+    flex-wrap: wrap;
+}
+
+nav.open {
+    display: block;
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    padding: 1.5rem 0 0.5rem;
+}
+
+nav a {
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: color var(--transition);
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
 /* footer */
 footer {
     background-color: var(--card-color);
